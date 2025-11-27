@@ -1,0 +1,17 @@
+{
+  "main": {
+    "title": "Main Page",
+    "underTitle": "under title",
+    "button": {
+      "next": "next page"
+    }
+  },
+  "change": {
+    "title": "Change Language",
+    "ukraine": "Ukrainian",
+    "english": "English",
+    "button": {
+      "prev": "previous page"
+    }
+  }
+}
